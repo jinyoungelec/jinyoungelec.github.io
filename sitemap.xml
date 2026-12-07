@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://jinyoungelectric.com/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jinyoungelectric.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jinyoungelectric.com/en/"/>
+  </url>
+  <url>
+    <loc>https://jinyoungelectric.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jinyoungelectric.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jinyoungelectric.com/en/"/>
+  </url>
+  <url>
+    <loc>https://jinyoungelectric.com/products/traveling-cable/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jinyoungelectric.com/products/traveling-cable/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jinyoungelectric.com/en/products/traveling-cable/"/>
+  </url>
+  <url>
+    <loc>https://jinyoungelectric.com/en/products/traveling-cable/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jinyoungelectric.com/products/traveling-cable/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jinyoungelectric.com/en/products/traveling-cable/"/>
+  </url>
+  <url>
+    <loc>https://jinyoungelectric.com/products/hoistway-wire/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jinyoungelectric.com/products/hoistway-wire/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jinyoungelectric.com/en/products/hoistway-wire/"/>
+  </url>
+  <url>
+    <loc>https://jinyoungelectric.com/en/products/hoistway-wire/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jinyoungelectric.com/products/hoistway-wire/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jinyoungelectric.com/en/products/hoistway-wire/"/>
+  </url>
+  <url>
+    <loc>https://jinyoungelectric.com/products/machine-room-cable/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jinyoungelectric.com/products/machine-room-cable/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jinyoungelectric.com/en/products/machine-room-cable/"/>
+  </url>
+  <url>
+    <loc>https://jinyoungelectric.com/en/products/machine-room-cable/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jinyoungelectric.com/products/machine-room-cable/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jinyoungelectric.com/en/products/machine-room-cable/"/>
+  </url>
+  <url>
+    <loc>https://jinyoungelectric.com/prospective/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jinyoungelectric.com/prospective/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jinyoungelectric.com/en/prospective/"/>
+  </url>
+  <url>
+    <loc>https://jinyoungelectric.com/en/prospective/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://jinyoungelectric.com/prospective/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jinyoungelectric.com/en/prospective/"/>
+  </url>
+</urlset>

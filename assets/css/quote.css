@@ -1,0 +1,350 @@
+.quote-page {
+  --quote-paper: #f3f5f7;
+  --quote-line: #dbe1e6;
+  --quote-ink: #111e2d;
+  --quote-muted: #506070;
+}
+
+.quote-hero {
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  padding-block: 24px clamp(36px, 4.5vw, 60px);
+  background: #111e2d;
+  color: #fff;
+}
+
+.quote-hero::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 52%;
+  content: "";
+  background-image: linear-gradient(#ffffff12 1px, transparent 1px), linear-gradient(90deg, #ffffff12 1px, transparent 1px);
+  background-size: 34px 34px;
+  mask-image: linear-gradient(90deg, transparent, #000);
+  pointer-events: none;
+}
+
+.quote-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #dbe3e9;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.quote-breadcrumb a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.quote-breadcrumb i {
+  font-size: 10px;
+}
+
+.quote-page .quote-hero h1 {
+  margin: clamp(20px, 3.3vw, 40px) 0 12px;
+  color: #fff;
+  font-size: clamp(42px, 6vw, 77px);
+  line-height: 1.05;
+  letter-spacing: -.055em;
+  text-wrap: initial;
+}
+
+.quote-hero p {
+  max-width: 630px;
+  color: #dbe4ed;
+  font-size: clamp(16px, 1.65vw, 19px);
+  line-height: 1.65;
+  word-break: keep-all;
+}
+
+.quote-main {
+  padding-block: clamp(28px, 4.5vw, 70px) clamp(48px, 6vw, 88px);
+  background: var(--quote-paper);
+}
+
+.quote-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, .42fr);
+  align-items: start;
+  gap: clamp(18px, 3.3vw, 52px);
+}
+
+.quote-card,
+.quote-sidebar {
+  min-width: 0;
+  border: 1px solid var(--quote-line);
+  padding: clamp(18px, 3.2vw, 45px);
+  background: #fff;
+}
+
+.quote-card-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 5px 18px;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--quote-line);
+}
+
+.quote-page h2 {
+  margin: 0;
+  color: var(--quote-ink);
+  font-size: clamp(23px, 2.6vw, 35px);
+  line-height: 1.18;
+  letter-spacing: -.036em;
+}
+
+.quote-card-heading p {
+  color: var(--quote-muted);
+  font-size: 13px;
+}
+
+#quote-form {
+  scroll-margin-top: 135px;
+}
+
+.quote-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 18px;
+}
+
+.quote-field-wide {
+  grid-column: 1 / -1;
+}
+
+.quote-field label {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--quote-ink);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.quote-field label > span {
+  color: var(--red, #bf202c);
+}
+
+.quote-field label small {
+  margin-left: 4px;
+  color: var(--quote-muted);
+  font-weight: 450;
+}
+
+.quote-field :is(input, select, textarea) {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid #aab5bf;
+  border-radius: 2px;
+  padding: 11px 12px;
+  background: #fff;
+  color: var(--quote-ink);
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.quote-field textarea {
+  min-height: 126px;
+  resize: vertical;
+}
+
+.quote-field :is(input, select, textarea):focus {
+  outline: 2px solid #1265b5;
+  outline-offset: 1px;
+}
+
+.quote-field :is(input, textarea)::placeholder {
+  color: #586778;
+  opacity: 1;
+}
+
+.quote-privacy {
+  margin-top: 17px;
+  color: var(--quote-muted);
+  font-size: 13px;
+  line-height: 1.65;
+  word-break: keep-all;
+}
+
+.quote-mode, .quote-status {
+  margin: 17px 0 0;
+  border-left: 3px solid #3e6079;
+  padding: 11px 13px;
+  background: #eef4f8;
+  color: #18334e;
+  font-size: 14px;
+  line-height: 1.55;
+  word-break: keep-all;
+}
+
+.quote-mode a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.quote-status[data-state="success"] {
+  border-color: #238055;
+  background: #eff7f2;
+  color: #16472f;
+}
+
+.quote-status[data-state="error"] {
+  border-color: #b72129;
+  background: #fff2f2;
+  color: #741b23;
+}
+
+.quote-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  margin-top: 20px;
+}
+
+.quote-actions :is(.button, .quote-draft) {
+  min-height: 48px;
+  font-size: 14px;
+}
+
+.quote-send {
+  cursor: pointer;
+}
+
+.quote-send:disabled {
+  opacity: .7;
+  cursor: wait;
+}
+
+.quote-draft {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--quote-ink);
+  font-weight: 700;
+  text-underline-offset: 4px;
+}
+
+.quote-draft:hover {
+  text-decoration: underline;
+}
+
+.quote-actions[data-mode="draft"] .quote-draft {
+  border-radius: 3px;
+  padding: 10px 17px;
+  background: var(--red, #bf202c);
+  color: #fff;
+}
+
+.quote-sidebar {
+  border-top: 3px solid var(--red, #bf202c);
+}
+
+.quote-sidebar-icon {
+  display: inline-block;
+  margin-bottom: 11px;
+  color: var(--red, #bf202c);
+  font-size: 25px;
+}
+
+.quote-sidebar h2 {
+  font-size: clamp(22px, 2.25vw, 30px);
+}
+
+.quote-sidebar p {
+  margin-top: 9px;
+  color: var(--quote-muted);
+  font-size: 14px;
+  line-height: 1.65;
+  word-break: keep-all;
+}
+
+.quote-contact-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--red, #bf202c);
+  font-size: 15px;
+  font-weight: 720;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}
+
+.quote-contact-link i {
+  margin-left: 4px;
+  font-size: 12px;
+}
+
+.quote-sidebar address {
+  margin-top: 22px;
+  border-top: 1px solid var(--quote-line);
+  padding-top: 19px;
+  font-style: normal;
+}
+
+.quote-sidebar address h3 {
+  color: var(--quote-ink);
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.quote-sidebar address a {
+  display: inline-block;
+  margin-top: 7px;
+  color: var(--quote-ink);
+  font-size: 14px;
+}
+
+.quote-sidebar address a:hover {
+  text-decoration: underline;
+}
+
+.quote-footer {
+  padding-block: 23px;
+  background: #fff;
+}
+
+.quote-footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 25px;
+}
+
+.quote-footer .brand {
+  width: 133px;
+}
+
+.quote-footer p {
+  color: var(--quote-muted);
+  font-size: 13px;
+}
+
+@media (max-width: 780px) {
+  .quote-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 540px) {
+  .quote-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .quote-main .shell {
+    width: calc(100% - 28px);
+  }
+
+  .quote-card-heading {
+    margin-bottom: 19px;
+    padding-bottom: 14px;
+  }
+}
